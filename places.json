@@ -1,0 +1,648 @@
+[
+ {
+  "key": "must0",
+  "title": "Ubud core: Campuhan Ridge Walk, Monkey Forest, Ubud Palace, Art Market",
+  "area": "Ubud",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "must1",
+  "title": "Uluwatu Temple and Kecak fire dance",
+  "area": "Bukit",
+  "wiki": "Uluwatu Temple"
+ },
+ {
+  "key": "must2",
+  "title": "Tegalalang and Jatiluwih rice terraces",
+  "area": "Ubud / Tabanan",
+  "wiki": "Tegallalang Rice Terrace"
+ },
+ {
+  "key": "must3",
+  "title": "Tirta Empul",
+  "area": "Tampaksiring",
+  "wiki": "Tirta Empul"
+ },
+ {
+  "key": "must4",
+  "title": "Waterfall circuit: Tegenungan, Kanto Lampo, Tibumana, Tukad Cepung",
+  "area": "Gianyar / Bangli"
+ },
+ {
+  "key": "must5",
+  "title": "Mount Batur sunrise trek",
+  "area": "Kintamani",
+  "wiki": "Mount Batur"
+ },
+ {
+  "key": "must6",
+  "title": "Tanah Lot",
+  "area": "Tabanan",
+  "wiki": "Tanah Lot"
+ },
+ {
+  "key": "must7",
+  "title": "Ulun Danu Beratan Temple",
+  "area": "Bedugul",
+  "wiki": "Pura Ulun Danu Beratan"
+ },
+ {
+  "key": "must8",
+  "title": "Nusa Penida: Kelingking, Broken Beach, Angel's Billabong",
+  "area": "Island off SE coast",
+  "wiki": "Nusa Penida"
+ },
+ {
+  "key": "must9",
+  "title": "Pura Lempuyang (Gate of Heaven)",
+  "area": "East Bali",
+  "wiki": "Pura Lempuyang Luhur"
+ },
+ {
+  "key": "must10",
+  "title": "Sekumpul Waterfall",
+  "area": "North Bali",
+  "wiki": "Sekumpul Waterfall"
+ },
+ {
+  "key": "must11",
+  "title": "Besakih Great Temple",
+  "area": "Karangasem",
+  "wiki": "Besakih"
+ },
+ {
+  "key": "must12",
+  "title": "Tirta Gangga",
+  "area": "East Bali",
+  "wiki": "Tirta Gangga"
+ },
+ {
+  "key": "must13",
+  "title": "Garuda Wisnu Kencana (GWK)",
+  "area": "Bukit",
+  "wiki": "Garuda Wisnu Kencana"
+ },
+ {
+  "key": "must14",
+  "title": "Jimbaran Bay seafood dinner",
+  "area": "Jimbaran",
+  "wiki": "Jimbaran"
+ },
+ {
+  "key": "hidden0",
+  "title": "Tukad Cepung Waterfall",
+  "area": "Bangli, about 1 hr from Ubud",
+  "wiki": "Tukad Cepung Waterfall"
+ },
+ {
+  "key": "hidden1",
+  "title": "Sidemen Valley",
+  "area": "East Bali, about 1.5 hr from Ubud",
+  "wiki": "Sidemen"
+ },
+ {
+  "key": "hidden2",
+  "title": "Tegal Wangi Beach",
+  "area": "Uluwatu / Jimbaran",
+  "wiki": "Tegal Wangi Beach"
+ },
+ {
+  "key": "hidden3",
+  "title": "Bayad Waterfall",
+  "area": "Tegallalang, 30 min from Ubud"
+ },
+ {
+  "key": "hidden4",
+  "title": "Banjar Mancingan rice terraces",
+  "area": "20 min from Ubud"
+ },
+ {
+  "key": "hidden5",
+  "title": "Suluban (Blue Point) Beach",
+  "area": "Uluwatu",
+  "wiki": "Suluban Beach"
+ },
+ {
+  "key": "hidden6",
+  "title": "Thomas Beach",
+  "area": "Uluwatu",
+  "wiki": "Thomas Beach"
+ },
+ {
+  "key": "hidden7",
+  "title": "Green Bowl Beach",
+  "area": "Bukit",
+  "wiki": "Green Bowl Beach"
+ },
+ {
+  "key": "hidden8",
+  "title": "Nyang Nyang Beach",
+  "area": "Bukit",
+  "wiki": "Nyang Nyang Beach"
+ },
+ {
+  "key": "hidden9",
+  "title": "Banyumala Twin Waterfalls",
+  "area": "Wanagiri, North Bali",
+  "wiki": "Banyumala Waterfall"
+ },
+ {
+  "key": "hidden10",
+  "title": "Jatiluwih rice terraces",
+  "area": "Tabanan",
+  "wiki": "Jatiluwih"
+ },
+ {
+  "key": "hidden11",
+  "title": "Munduk village",
+  "area": "North-central highlands",
+  "wiki": "Munduk"
+ },
+ {
+  "key": "hidden12",
+  "title": "Amed",
+  "area": "Northeast coast",
+  "wiki": "Amed, Bali"
+ },
+ {
+  "key": "hidden13",
+  "title": "Bias Tugel Beach",
+  "area": "Padangbai",
+  "wiki": "Bias Tugel"
+ },
+ {
+  "key": "hidden14",
+  "title": "Virgin Beach (Pantai Pasir Putih)",
+  "area": "Karangasem"
+ },
+ {
+  "key": "hidden15",
+  "title": "Leke Leke Waterfall",
+  "area": "Tabanan"
+ },
+ {
+  "key": "hidden16",
+  "title": "Penglipuran Traditional Village",
+  "area": "Bangli",
+  "wiki": "Penglipuran"
+ },
+ {
+  "key": "hidden17",
+  "title": "Hidden Canyon Beji Guwang",
+  "area": "Gianyar"
+ },
+ {
+  "key": "hidden18",
+  "title": "Underwater Buddha Point",
+  "area": "Nusa Ceningan"
+ },
+ {
+  "key": "hidden19",
+  "title": "Gatep Lawas Ambengan",
+  "area": "North Bali"
+ },
+ {
+  "key": "act0",
+  "title": "Waterfall hopping",
+  "area": ""
+ },
+ {
+  "key": "act1",
+  "title": "Rice terrace walks",
+  "area": ""
+ },
+ {
+  "key": "act2",
+  "title": "Mount Batur sunrise trek, then hot springs",
+  "area": "",
+  "wiki": "Mount Batur"
+ },
+ {
+  "key": "act3",
+  "title": "Aling-Aling cliff jumps and slides",
+  "area": ""
+ },
+ {
+  "key": "act4",
+  "title": "Snorkelling or diving",
+  "area": ""
+ },
+ {
+  "key": "act5",
+  "title": "White-water rafting",
+  "area": ""
+ },
+ {
+  "key": "act6",
+  "title": "Ubud Palace and evening dance",
+  "area": "",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "act7",
+  "title": "Ubud Art Market and Sukawati Art Market",
+  "area": "",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "act8",
+  "title": "Temple visits: Tirta Empul, Uluwatu, Tanah Lot, Ulun Danu Beratan, Besakih",
+  "area": ""
+ },
+ {
+  "key": "act9",
+  "title": "Beach day",
+  "area": ""
+ },
+ {
+  "key": "act10",
+  "title": "Surf lesson",
+  "area": ""
+ },
+ {
+  "key": "act11",
+  "title": "Spa treatment",
+  "area": ""
+ },
+ {
+  "key": "act12",
+  "title": "Yoga class",
+  "area": ""
+ },
+ {
+  "key": "act13",
+  "title": "Beach club: Potato Head, Mrs Sippy, Finns",
+  "area": ""
+ },
+ {
+  "key": "act14",
+  "title": "Balinese cooking class (Paon Bali, Casa Luna, Chef Mudana)",
+  "area": ""
+ },
+ {
+  "key": "act15",
+  "title": "Coffee tasting plantation (Abian Kusuma Sari)",
+  "area": ""
+ },
+ {
+  "key": "act16",
+  "title": "Silver jewellery workshop",
+  "area": ""
+ },
+ {
+  "key": "act17",
+  "title": "Museums and galleries",
+  "area": ""
+ },
+ {
+  "key": "act18",
+  "title": "Upside Down World",
+  "area": ""
+ },
+ {
+  "key": "act19",
+  "title": "POD chocolate factory tour",
+  "area": ""
+ },
+ {
+  "key": "act20",
+  "title": "Waterbom Bali water park",
+  "area": "",
+  "wiki": "Waterbom Bali"
+ },
+ {
+  "key": "act21",
+  "title": "Cafe hopping",
+  "area": ""
+ },
+ {
+  "key": "act22",
+  "title": "Batur sunrise with jungle swing and coffee",
+  "area": ""
+ },
+ {
+  "key": "act23",
+  "title": "Ubud full-day tour (Tegalalang, Tegenungan, Monkey Forest, Tirta Empul)",
+  "area": "",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "act24",
+  "title": "Nusa Penida west-side day tour",
+  "area": ""
+ },
+ {
+  "key": "act25",
+  "title": "Garuda Wisnu Kencana (GWK) visit",
+  "area": "",
+  "wiki": "Garuda Wisnu Kencana"
+ },
+ {
+  "key": "stay0",
+  "title": "Ubud",
+  "area": "Culture, nature, wellness, couples",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "stay1",
+  "title": "Uluwatu / Bukit",
+  "area": "Cliffs, beaches, sunset",
+  "wiki": "Uluwatu"
+ },
+ {
+  "key": "stay2",
+  "title": "Seminyak",
+  "area": "First timers, food, shopping, beach clubs",
+  "wiki": "Seminyak"
+ },
+ {
+  "key": "stay3",
+  "title": "Canggu",
+  "area": "Cafes, surf, digital-nomad scene",
+  "wiki": "Canggu"
+ },
+ {
+  "key": "stay4",
+  "title": "Jimbaran",
+  "area": "Calm resorts, seafood dinners",
+  "wiki": "Jimbaran"
+ },
+ {
+  "key": "stay5",
+  "title": "Nusa Dua",
+  "area": "Five-star resorts, families",
+  "wiki": "Nusa Dua"
+ },
+ {
+  "key": "stay6",
+  "title": "Sanur",
+  "area": "Relaxed stay, older couples, families",
+  "wiki": "Sanur"
+ },
+ {
+  "key": "adv0",
+  "title": "ATV / quad bike ride",
+  "area": "Ubud area"
+ },
+ {
+  "key": "adv1",
+  "title": "Water sports package",
+  "area": "Tanjung Benoa / Nusa Dua"
+ },
+ {
+  "key": "adv2",
+  "title": "Paragliding (tandem)",
+  "area": "Timbis Beach, Uluwatu, Nusa Dua"
+ },
+ {
+  "key": "adv3",
+  "title": "Nusa Penida day trip",
+  "area": "Kelingking, Angel's Billabong, Broken Beach, Crystal Bay"
+ },
+ {
+  "key": "adv4",
+  "title": "White water rafting",
+  "area": "Ayung (Ubud) or Telaga Waja (East Bali)"
+ },
+ {
+  "key": "adv5",
+  "title": "Mount Batur sunrise trek",
+  "area": "Kintamani",
+  "wiki": "Mount Batur"
+ },
+ {
+  "key": "adv6",
+  "title": "Surf lesson",
+  "area": "Canggu, Kuta, Seminyak"
+ },
+ {
+  "key": "adv7",
+  "title": "Bali Swing and jungle swings",
+  "area": "Ubud"
+ },
+ {
+  "key": "adv8",
+  "title": "Zipline / canopy",
+  "area": "Alas Harum, Ubud"
+ },
+ {
+  "key": "adv9",
+  "title": "Waterbom Bali water park",
+  "area": "Kuta",
+  "wiki": "Waterbom Bali"
+ },
+ {
+  "key": "adv10",
+  "title": "Bali Safari and Marine Park / Bali Zoo",
+  "area": "Gianyar",
+  "wiki": "Bali Safari and Marine Park"
+ },
+ {
+  "key": "adv11",
+  "title": "Camel safari, beach horse riding, flyboard",
+  "area": "Nusa Dua, Saba Beach"
+ },
+ {
+  "key": "club0",
+  "title": "FINNS Beach Club",
+  "area": "Berawa, Canggu",
+  "wiki": "Finns Beach Club"
+ },
+ {
+  "key": "club1",
+  "title": "La Brisa",
+  "area": "Echo Beach, Canggu"
+ },
+ {
+  "key": "club2",
+  "title": "Potato Head Beach Club",
+  "area": "Petitenget, Seminyak",
+  "wiki": "Potato Head Beach Club"
+ },
+ {
+  "key": "club3",
+  "title": "Atlas Beach Club",
+  "area": "Canggu"
+ },
+ {
+  "key": "club4",
+  "title": "Savaya",
+  "area": "Uluwatu cliff",
+  "wiki": "Savaya Bali"
+ },
+ {
+  "key": "club5",
+  "title": "Single Fin",
+  "area": "Uluwatu (Suluban)",
+  "wiki": "Single Fin"
+ },
+ {
+  "key": "club6",
+  "title": "Sundays Beach Club",
+  "area": "Ungasan, Uluwatu"
+ },
+ {
+  "key": "club7",
+  "title": "Ulu Cliffhouse / El Kabron / OneEighty",
+  "area": "Uluwatu cliffs"
+ },
+ {
+  "key": "club8",
+  "title": "The Lawn",
+  "area": "Canggu"
+ },
+ {
+  "key": "club9",
+  "title": "Cafe del Mar",
+  "area": "Canggu"
+ },
+ {
+  "key": "club10",
+  "title": "Mari, Sandy Bay, Suku",
+  "area": "South Bali / Nusa Lembongan"
+ },
+ {
+  "key": "club11",
+  "title": "Sundara (Four Seasons)",
+  "area": "Jimbaran"
+ },
+ {
+  "key": "dive0",
+  "title": "Nusa Penida: Manta Point and Crystal Bay",
+  "area": "Nusa Penida",
+  "wiki": "Nusa Penida"
+ },
+ {
+  "key": "dive1",
+  "title": "Blue Lagoon",
+  "area": "Padangbai",
+  "wiki": "Blue Lagoon, Padangbai"
+ },
+ {
+  "key": "dive2",
+  "title": "Jemeluk Bay and the Japanese wreck",
+  "area": "Amed"
+ },
+ {
+  "key": "dive3",
+  "title": "USAT Liberty wreck",
+  "area": "Tulamben",
+  "wiki": "USAT Liberty"
+ },
+ {
+  "key": "dive4",
+  "title": "Mangrove Point",
+  "area": "Nusa Lembongan / Penida"
+ },
+ {
+  "key": "dive5",
+  "title": "Menjangan Island",
+  "area": "West Bali National Park",
+  "wiki": "Menjangan Island"
+ },
+ {
+  "key": "dive6",
+  "title": "Turtle Island and glass-bottom boat",
+  "area": "Tanjung Benoa"
+ },
+ {
+  "key": "dive7",
+  "title": "Discover Scuba (no certificate)",
+  "area": "Nusa Penida / Tulamben"
+ },
+ {
+  "key": "night0",
+  "title": "Uluwatu Kecak and fire dance",
+  "area": "Uluwatu Temple",
+  "wiki": "Uluwatu Temple"
+ },
+ {
+  "key": "night1",
+  "title": "Bali Hai sunset dinner cruise",
+  "area": "Benoa Harbour"
+ },
+ {
+  "key": "night2",
+  "title": "Devdan Show",
+  "area": "Nusa Dua",
+  "wiki": "Devdan Show"
+ },
+ {
+  "key": "night3",
+  "title": "Rock Bar",
+  "area": "Jimbaran (Ayana)",
+  "wiki": "Rock Bar Bali"
+ },
+ {
+  "key": "night4",
+  "title": "Motel Mexicola",
+  "area": "Seminyak"
+ },
+ {
+  "key": "night5",
+  "title": "Woo Bar",
+  "area": "Seminyak (W Bali)"
+ },
+ {
+  "key": "night6",
+  "title": "Legong dance",
+  "area": "Ubud Palace",
+  "wiki": "Legong"
+ },
+ {
+  "key": "night7",
+  "title": "GWK Culture Park and Kecak show",
+  "area": "Ungasan"
+ },
+ {
+  "key": "night8",
+  "title": "Night markets",
+  "area": "Sanur, Kuta, Seminyak, Kreneng"
+ },
+ {
+  "key": "night9",
+  "title": "Night safari",
+  "area": "Bali Safari / Bali Zoo"
+ },
+ {
+  "key": "night10",
+  "title": "Jalan Double Six bars",
+  "area": "Seminyak / Legian"
+ },
+ {
+  "key": "well0",
+  "title": "Balinese massage",
+  "area": "Everywhere"
+ },
+ {
+  "key": "well1",
+  "title": "Lulur massage and flower bath",
+  "area": "Nusa Dua / Seminyak / Ubud"
+ },
+ {
+  "key": "well2",
+  "title": "Ubud wellness day",
+  "area": "Ubud",
+  "wiki": "Ubud"
+ },
+ {
+  "key": "well3",
+  "title": "Balinese cooking class",
+  "area": "Ubud"
+ },
+ {
+  "key": "well4",
+  "title": "Yoga class",
+  "area": "Canggu (The Practice), Ubud"
+ },
+ {
+  "key": "well5",
+  "title": "Gong meditation",
+  "area": "Klungkung"
+ },
+ {
+  "key": "well6",
+  "title": "Melukat purification",
+  "area": "Ubud / East Bali"
+ }
+]
